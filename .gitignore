@@ -1,0 +1,81 @@
+# --- Environment & Secrets ---
+# NEVER commit secrets or local environment variables to version control.
+# It's common to commit a .env.example file as a template.
+.env
+.env.*
+!/.env.example
+
+
+# --- General / OS / IDE ---
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+# It's okay to commit specific VS Code settings for team consistency
+!/.vscode/settings.json
+!/.vscode/extensions.json
+!/.vscode/launch.json
+
+# PyCharm
+.idea/
+
+
+# --- Python ---
+# Byte-compiled / optimized / C extensions
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Pytest and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+
+# --- Node.js (specifically for the /frontend directory) ---
+# Dependencies - this directory can be very large
+frontend/node_modules/
+
+# Production build artifacts
+frontend/build/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+
+# --- Docker ---
+# Ignore persistent data volumes that are locally generated
+db_data/
+
+
+# --- Machine Learning Artifacts ---
+# Ignore serialized models and datasets. These are typically generated
+# during the build or training process and can be large.
+*.joblib
+*.pkl
+*.h5
+
+# Ignore the content of the data directory for the RAG service.
+# Use a .gitkeep file if you want to commit the empty directory structure.
+rag-service/data/*
+!rag-service/data/.gitkeep

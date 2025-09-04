@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+langchain
+pymilvus
+# sentence-transformers is a popular library for creating high-quality text embeddings
+sentence-transformers
+# pypdf is a LangChain document loader for reading PDF files
+pypdf
